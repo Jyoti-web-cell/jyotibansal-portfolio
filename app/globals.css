@@ -385,7 +385,7 @@ h1 {
   border-radius: 12px;
   border: 1px solid rgba(108,228,230,.28);
   background-image:
-    url("/jyoti-profile.jpg.jpeg"),
+    url("/jyoti-profile.jpeg"),
     radial-gradient(circle at 50% 30%, rgba(80,157,205,.42), transparent 48%),
     linear-gradient(145deg, #1b3654, #0b1422 75%);
   background-size: cover;
