@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Jyoti Bansal | Integration, Data & AI",
   description:
     "Portfolio of Jyoti Bansal — exploring enterprise integration, data modernisation, AI agents and automation.",
-  metadataBase: new URL("https://jyotibansal.com"),
+  metadataBase: new URL("https://jyotibansal.tech"),
   openGraph: {
     title: "Jyoti Bansal | Integration, Data & AI",
     description:

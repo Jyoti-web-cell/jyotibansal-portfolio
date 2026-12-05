@@ -1,6 +1,6 @@
-# Jyoti Bansal — Personal Portfolio
+# Jyoti Bansal — Personal Portfolio (Version 2)
 
-A responsive Next.js portfolio starter for **Jyoti Bansal**, focused on Integration Architecture, Data Modernisation, AI and Enterprise Automation.
+A responsive Next.js portfolio focused on Integration Architecture, Data Modernisation, AI and Enterprise Automation.
 
 ## Run locally
 
@@ -13,25 +13,25 @@ npm run dev
 
 Open http://localhost:3000.
 
+## Add your profile photograph
+
+Copy your chosen professional portrait into the `public` folder and name it exactly `jyoti-profile.jpg`. Use a clear, high-resolution portrait with your face visible; a vertical image works best. The About section is already wired to this file.
+
 ## Before publishing
 
-1. Review the About text and project descriptions to ensure every statement reflects your preferred public positioning.
-2. Replace `hello@jyotibansal.com` with the email address you want to publish.
-3. Confirm that `jyotibansal.com` is available and register it with a domain registrar.
-4. Update the metadata URL in `app/layout.tsx` if you choose a different domain.
-5. Add a professional headshot or project screenshots only if you want them displayed.
-6. Deploy the project to Vercel and connect your domain.
+1. Confirm all biography and project descriptions accurately reflect your public experience.
+2. The contact link currently uses `jyoti.bansal@blocktxm.com`; confirm this is the address you want publicly displayed.
+3. Check availability and register `jyotibansal.tech` with a domain registrar.
+4. Update `metadataBase` in `app/layout.tsx` if you select another domain.
+5. Keep client names, credentials, data models and confidential implementation details out of public case studies.
 
-## Deploy to Vercel
+## Update the live Vercel site
 
-1. Create a GitHub repository and push this project.
-2. Sign in to Vercel and import the GitHub repository.
-3. Keep the default Next.js build settings.
-4. Deploy, then add your custom domain in Vercel project settings.
+1. Replace the files in your existing GitHub repository with this version (or copy the updated `app` folder into your repo).
+2. Add `public/jyoti-profile.jpg`.
+3. Commit and push to the `main` branch.
+4. Vercel should automatically build and deploy the new commit.
 
-## Content notes
+## Deploy manually
 
-- The IFS / Snowflake / Workato / Unanet project is described at a high level. Keep client names, credentials, data models and confidential implementation details out of the public portfolio.
-- The contact email is a placeholder and must be replaced before launch.
-- Social links are prefilled with the LinkedIn and YouTube URLs supplied for this portfolio.
-# jyotibansal-portfolio
+Import the GitHub repository into Vercel, use the Next.js preset, and deploy.

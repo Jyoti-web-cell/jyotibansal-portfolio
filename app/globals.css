@@ -60,10 +60,13 @@ h1 { font-size: clamp(44px, 5.8vw, 74px); line-height: 1.04; letter-spacing: -.0
 .section-heading { margin-bottom: 54px; }
 .section-heading h2, .contact-inner h2 { margin: 20px 0 0; font-size: clamp(34px, 4.5vw, 54px); line-height: 1.12; letter-spacing: -.055em; }
 .muted-heading { color: #7f90a8; }
-.about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 90px; }
-.about-statement { border-left: 1px solid var(--cyan); padding: 8px 0 8px 28px; }
-.quote-mark { font-size: 42px; color: var(--cyan); line-height: .7; }
-.about-statement p { max-width: 400px; font-size: 25px; line-height: 1.42; letter-spacing: -.035em; margin: 14px 0 0; }
+.about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 90px; align-items: center; }
+.about-profile-card { max-width: 360px; }
+.profile-photo-frame { position: relative; width: 100%; aspect-ratio: 4 / 4.5; overflow: hidden; border-radius: 12px; border: 1px solid rgba(108,228,230,.28); background-image: url("/jyoti-profile.jpg"), radial-gradient(circle at 50% 30%, rgba(80,157,205,.42), transparent 48%), linear-gradient(145deg, #1b3654, #0b1422 75%); background-size: cover; background-position: center 35%; box-shadow: 0 22px 60px rgba(0,0,0,.25); }
+.profile-photo-fallback { position: absolute; inset: 0; display: grid; place-items: center; color: rgba(174,222,244,.8); font-size: 64px; font-weight: 700; letter-spacing: -.08em; }
+.profile-caption { display: flex; flex-direction: column; gap: 5px; padding: 15px 2px 0; }
+.profile-caption strong { font-size: 16px; }
+.profile-caption span { color: var(--cyan); font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
 .about-body p { color: #9eafc4; font-size: 14px; line-height: 1.9; margin: 0 0 17px; }
 .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--cyan); font-size: 12px; font-weight: 700; margin-top: 10px; }
 .focus-section, .resources-section { background: #0c1422; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -120,7 +123,7 @@ h1 { font-size: clamp(44px, 5.8vw, 74px); line-height: 1.04; letter-spacing: -.0
   .intro-inner { align-items: flex-start; flex-direction: column; gap: 8px; }.interest-list { gap: 10px; font-size: 10px; }
   .section-block { padding-top: 78px; padding-bottom: 78px; }.section-heading { margin-bottom: 35px; }
   .section-heading h2 { font-size: 39px; }
-  .about-grid { grid-template-columns: 1fr; gap: 35px; }.about-statement p { font-size: 22px; }
+  .about-grid { grid-template-columns: 1fr; gap: 35px; }.about-profile-card { max-width: 310px; }
   .focus-grid, .resource-grid { grid-template-columns: 1fr; }.focus-card { min-height: 205px; }
   .heading-row { display: block; }.heading-aside { margin-top: 20px; }
   .project-row { grid-template-columns: 25px 42px 1fr; gap: 12px; padding: 25px 0; }

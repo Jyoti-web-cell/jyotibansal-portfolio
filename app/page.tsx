@@ -22,7 +22,7 @@ const projects = [
     category: "ENTERPRISE INTEGRATION",
     title: "SAP BTP + Workato",
     description:
-      "A proof of concept demonstrating business-partner data retrieval from SAP S/4HANA and delivery into a Workato data table.",
+      "Designed and tested a REST-based integration flow to retrieve SAP S/4HANA Business Partner records and land the response in a Workato data table. The POC included endpoint configuration, response handling and retry/error-path validation.",
     tags: ["SAP BTP", "REST API", "Workato"],
     icon: Network,
   },
@@ -31,7 +31,7 @@ const projects = [
     category: "DATA & SYSTEMS",
     title: "IFS → Snowflake → Unanet",
     description:
-      "An integration architecture exploring how curated Snowflake data can support downstream Unanet processes through Workato.",
+      "A one-way batch integration pattern connecting IFS source data to curated Snowflake consumption datasets, then using Workato to prepare downstream Unanet records. The work includes source-to-target analysis, data mapping considerations and API connectivity exploration.",
     tags: ["Snowflake", "Workato", "Unanet"],
     icon: Database,
   },
@@ -40,7 +40,7 @@ const projects = [
     category: "GENERATIVE AI",
     title: "RAG & Agentic AI",
     description:
-      "Learning resources and practical explorations covering retrieval, grounding, evaluation and agent-based workflows.",
+      "A growing set of technical explorations covering document chunking, embeddings, vector and hybrid retrieval, grounded responses, evaluation metrics and agentic workflow patterns.",
     tags: ["RAG", "LLMs", "AI Agents"],
     icon: BrainCircuit,
   },
@@ -162,9 +162,14 @@ export default function Home() {
           <h2>Curious about systems.<br /><span className="muted-heading">Focused on meaningful solutions.</span></h2>
         </div>
         <div className="about-grid">
-          <div className="about-statement">
-            <span className="quote-mark">“</span>
-            <p>Technology creates value when systems, data and people work better together.</p>
+          <div className="about-profile-card">
+            <div className="profile-photo-frame" role="img" aria-label="Portrait of Jyoti Bansal">
+              <span className="profile-photo-fallback">JB</span>
+            </div>
+            <div className="profile-caption">
+              <strong>Jyoti Bansal</strong>
+              <span>Integration · Data · AI</span>
+            </div>
           </div>
           <div className="about-body">
             <p>
@@ -261,7 +266,7 @@ export default function Home() {
           <span className="section-index">05 — GET IN TOUCH</span>
           <h2>Have an idea worth<br /><span className="gradient-text">connecting?</span></h2>
           <p>Open to meaningful conversations around integration, data, AI, automation and technology collaboration.</p>
-          <a className="button button-primary" href="mailto:hello@jyotibansal.com">Start a conversation <Mail size={17} /></a>
+          <a className="button button-primary" href="mailto:jyoti.bansal@blocktxm.com">Start a conversation <Mail size={17} /></a>
           <div className="contact-socials">
             <a href="https://www.linkedin.com/in/jyotibansal9aug" target="_blank" rel="noreferrer"><Linkedin size={18} /> LinkedIn</a>
             <a href="https://www.youtube.com/@jyotibansal-techtalk" target="_blank" rel="noreferrer"><Youtube size={19} /> YouTube</a>
